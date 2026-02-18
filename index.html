@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="topbar">
+    <h2>Admin Dashboard</h2>
+</div>
+<div class="layout">
+    <div class="sidebar">
+        <ul>
+            <li onclick="showDashboard()">Dashboard</li>
+            <li onclick="showUsers()">Users</li>
+            <li onclick="showOrders()">Orders</li>
+        </ul>
+    </div>
+    <div class="main" id="mainContent"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
